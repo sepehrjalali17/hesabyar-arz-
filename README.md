@@ -1,9 +1,10 @@
-حساب یار شخصی ارز | HesabYar Arz
+https://myket.ir/app/com.appbuilder.abf660a95
 
+
+حساب یار شخصی ارز | HesabYar Arz
 مدیریت هوشمند معاملات ارزی | Smart Currency Transaction Management
 
 🇮🇷 معرفی برنامه
-https://myket.ir/app/com.appbuilder.abf660a95
 حساب یار شخصی ارز؛ دفتر معاملات ارزی شما، همیشه همراهتان!
 
 حساب یار شخصی ارز یک اپلیکیشن کاربردی برای ثبت، مدیریت و بررسی معاملات خرید و فروش ارز است.
